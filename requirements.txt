@@ -4,7 +4,6 @@ langchain-core
 langchain-community
 streamlit
 langchain-google-genai
-streamlit
 
 #Tavily Search Tool
 tavily-python
@@ -16,3 +15,6 @@ trafilatura
 requests
 lxml
 rich
+
+#Environment
+python-dotenv
