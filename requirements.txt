@@ -2,6 +2,7 @@
 langchain
 langchain-core
 langchain-community
+streamlit
 langchain-google-genai
 streamlit
 
